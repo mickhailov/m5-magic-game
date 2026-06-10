@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#17130f">
+    <title>Академія Фокусів</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="game-shell">
+      <section class="stage" aria-label="Гра Академія Фокусів">
+        <div class="topbar">
+          <div>
+            <p class="eyebrow">Академія Фокусів</p>
+            <h1>Розбери секрет ілюзії</h1>
+          </div>
+          <button class="icon-button" id="soundButton" type="button" aria-label="Звук увімкнено">♪</button>
+        </div>
+
+        <div class="scene" id="scene">
+          <div class="spotlight"></div>
+          <div class="table">
+            <div class="table-line"></div>
+          </div>
+          <div class="spark-layer" id="sparkLayer" aria-hidden="true"></div>
+          <img class="magician" id="magician" src="assets/avatar-generated.png" alt="Фокусник">
+          <div class="speech" id="speech">Фокус працює не через магію, а через увагу, пам'ять і точний момент.</div>
+          <div class="challenge-zone" id="challengeZone"></div>
+        </div>
+
+        <section class="mission-panel" aria-live="polite">
+          <div class="mission-head">
+            <div>
+              <p class="mission-kicker" id="levelLabel">Рівень 1</p>
+              <h2 id="missionTitle">Зникла карта</h2>
+            </div>
+            <div class="score-badge">
+              <span id="score">0</span>
+              <small>інсайт</small>
+            </div>
+          </div>
+          <p class="mission-text" id="missionText"></p>
+          <div class="clue-log" id="clueLog" aria-label="Нотатки розслідування"></div>
+          <div class="progress" aria-label="Прогрес">
+            <span id="progressFill"></span>
+          </div>
+          <div class="actions" id="actions"></div>
+        </section>
+      </section>
+
+      <aside class="portrait-strip" aria-label="Оригінальний образ героя">
+        <img src="assets/magician-photo.jpeg" alt="Портрет героя">
+        <div>
+          <p>Герой</p>
+          <strong>майбутній майстер сцени</strong>
+        </div>
+      </aside>
+    </main>
+
+    <template id="sparkTemplate">
+      <span class="spark"></span>
+    </template>
+
+    <script src="game.js"></script>
+  </body>
+</html>
